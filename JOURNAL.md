@@ -6,7 +6,7 @@
   ==================================================================
 -->
 
-## 11/2/2025 - I finished the BoM!  
+## 11/2/2025 10 AM - I finished the BoM!  
 
 I just got started! My inspiration was a BlackBerry Passport. That phone is like a brick with a square screen and a really, REALLY nice keyboard. 
 And when I first saw it, I just told to myself: "I want to build something like THAT one".
@@ -40,4 +40,17 @@ Here's the current BoM, subject to change:
 
 
 And I think that's about it! I am designing the schematics as of rn, while I'm writing this journal. Finding (I think, I HOPE) compatible parts required a bit of research, I spent a day on it but I also went to the gym, ate, did homework... so it wasn't a full day lmao.  
+
+## 11/2/2025 6 PM - I found handy info about the BlackBerry Q10 keyboard!  
+
+So after searching on google for a little bit, I found a [GitHub repo](https://github.com/arturo182/BBQ10KBD/) that has some explanations on how a BlackBerry Q10 keyboard works, esp. regarding the pinout of its connector.
+
+So after trying to start doing the schematics, I discovered that the footprint and symbol I had were... WRONG!!!! So I downloaded a new footprint from the same github repo. However, that repo did NOT include a symbol. So naturally I made one myself, even tho it took me a while (it was fun!)
+
+It has all the pins needed as stated on the BBQ10KBD GitHub repo's readme :3
+
+Here's the symbol I made + the footprint I linked it to:
+
+![Captura de pantalla 2025-11-02 183214](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzgyMCwicHVyIjoiYmxvYl9pZCJ9fQ==--d9bd932363d0e5dca38a1cea16a5fc3d4b19e6b8/Captura%20de%20pantalla%202025-11-02%20183214.png)![image](/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzgyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--8f3fc71867545673af0678927ba7259044d5debc/image.png)
+  
 
